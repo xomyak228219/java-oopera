@@ -1,10 +1,10 @@
 import java.util.ArrayList;
 
 public class Show {
-    private String title;
-    private int duration;
-    private Director director;
-    private ArrayList<Actor> listOfActors;
+    private final String title;
+    private final int duration;
+    private final Director director;
+    private final ArrayList<Actor> listOfActors;
 
     public Show(String title, int duration, Director director) {
         this.title = title;
@@ -15,6 +15,10 @@ public class Show {
 
     public String getTitle() {
         return title;
+    }
+
+    public int getDuration() {
+        return duration;
     }
 
     public void printDirectorInfo(){

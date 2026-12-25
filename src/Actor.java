@@ -1,7 +1,7 @@
 import java.util.Objects;
 public class Actor extends Person {
 
-    private int height;
+    private final int height;
 
     public Actor(String name, String surname, Gender gender, int height) {
         super(name, surname, gender);
@@ -13,7 +13,7 @@ public class Actor extends Person {
 
     @Override
     public String toString() {
-        return getName() +" "+ getSurname() + height;
+        return getName() +" "+ getSurname() + getHeight();
     }
 
     @Override
